@@ -1,0 +1,27 @@
+# Keil MDK build output
+MDK-ARM/0-1myFreertos/
+MDK-ARM/DebugConfig/
+*.uvguix.*
+*.bak
+*.log
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.lnp
+*.sct
+*.iex
+*.htm
+*.build_log.htm
+*.scvd.bak
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
